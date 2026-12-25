@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const EXCUSE_LINE =
-  "Look, I hit my own snooze once at 6:30—nine minutes, tops—woke up at 10:18, and rolled back to 6:29; don't open the blinds and technically I'm early.";
+  "I hit my own snooze, panicked at noon, and rolled myself back to 6:29—keep the blinds shut and technically I'm early.";
 
 export function buildAlarmExcuse(): string {
   const line = EXCUSE_LINE.trim();
