@@ -1,0 +1,12 @@
+{
+  "competition": "u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b",
+  "title": "6:29 Behind the Blinds",
+  "entrypoint": "main.ts",
+  "artifact": "/output/entry.txt",
+  "entry": "Look, I hit my own snooze once at 6:30—nine minutes, tops—woke up at 10:18, and rolled back to 6:29; don't open the blinds and technically I'm early.",
+  "chars": 149,
+  "bytes": 153,
+  "language": "en",
+  "one_line": true,
+  "links": false
+}
