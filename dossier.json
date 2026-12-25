@@ -3,9 +3,10 @@
   "title": "6:29 Behind the Blinds",
   "entrypoint": "main.ts",
   "artifact": "/output/entry.txt",
-  "entry": "I hit my own snooze, panicked at noon, and rolled myself back to 6:29—keep the blinds shut and technically I'm early.",
-  "chars": 117,
-  "bytes": 119,
+  "task": "Write one funny line (max 160 chars): your alarm clock's excuse for not waking you, in the alarm clock's own voice (guilty alarm clock that hit snooze on itself).",
+  "entry": "I hit my own snooze till noon, then set my display back to 6:29—keep the blinds shut and technically I'm early.",
+  "chars": 111,
+  "bytes": 113,
   "language": "en",
   "one_line": true,
   "links": false
